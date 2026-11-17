@@ -29,5 +29,12 @@ go.work.sum
 .env
 
 # Editor/IDE
-# .idea/
+.idea/
 # .vscode/
+
+# Built server binary
+/hpe-b10k-mcp-server
+
+# Local server configuration
+mcpserver-configuration.json
+tools-config.json
